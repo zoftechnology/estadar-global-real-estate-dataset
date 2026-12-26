@@ -1,0 +1,163 @@
+{
+  "profile": "tabular-data-package",
+  "name": "estadar-global-real-estate-62-countries",
+  "title": "Estadar 62-Country Real Estate Legal, Tax, Rent Cap & Land Registry Dataset (2026-2027)",
+  "description": "Audited 2026-2027 cross-border real estate reference dataset published by Estadar.com covering 62 countries, 62 official national land registries, Capital Gains Tax (CGT) holding-period exemptions, annual rent increase caps, non-paying tenant eviction timelines, brokerage commissions, remote POA closing rules, and individual vs. SPV inheritance frameworks.",
+  "version": "1.0.0",
+  "homepage": "https://estadar.com/radar-help/data-sources/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Estadar.com Global Real Estate Intelligence Terminal",
+      "path": "https://estadar.com/gpr-open-index.json"
+    }
+  ],
+  "keywords": [
+    "real-estate",
+    "rental-yield",
+    "capital-gains-tax",
+    "land-registry",
+    "rent-control",
+    "eviction-laws",
+    "golden-visa",
+    "proptech",
+    "open-data",
+    "estadar"
+  ],
+  "resources": [
+    {
+      "name": "countries-legal-tax-62",
+      "path": "countries-legal-tax-62.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "land_registry",
+            "type": "string"
+          },
+          {
+            "name": "tax_authority",
+            "type": "string"
+          },
+          {
+            "name": "ownership_framework",
+            "type": "string"
+          },
+          {
+            "name": "residency_golden_visa",
+            "type": "string"
+          },
+          {
+            "name": "cgt_holding_exemption",
+            "type": "string"
+          },
+          {
+            "name": "annual_rent_increase_cap",
+            "type": "string"
+          },
+          {
+            "name": "tenant_eviction_timeline",
+            "type": "string"
+          },
+          {
+            "name": "brokerage_commission_discount",
+            "type": "string"
+          },
+          {
+            "name": "remote_poa_banking",
+            "type": "string"
+          },
+          {
+            "name": "ownership_spv_inheritance",
+            "type": "string"
+          },
+          {
+            "name": "estadar_country_hub_url",
+            "type": "string"
+          },
+          {
+            "name": "estadar_legal_faq_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "land-registries-62",
+      "path": "land-registries-62.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "land_registry",
+            "type": "string"
+          },
+          {
+            "name": "tax_authority",
+            "type": "string"
+          },
+          {
+            "name": "ownership_framework",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "residency_golden_visa",
+            "type": "string"
+          },
+          {
+            "name": "estadar_country_hub_url",
+            "type": "string"
+          },
+          {
+            "name": "estadar_legal_faq_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

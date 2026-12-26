@@ -10,7 +10,7 @@ authors:
 version: "2026.12"
 date-released: "2026-12-26"
 url: "https://estadar.com/radar-help/data-sources/"
-repository-code: "https://github.com/estadar/estadar-global-real-estate-dataset"
+repository-code: "https://github.com/zoftechnology/estadar-global-real-estate-dataset"
 license: CC-BY-4.0
 keywords:
   - real estate

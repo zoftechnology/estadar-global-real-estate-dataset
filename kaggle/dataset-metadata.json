@@ -1,0 +1,34 @@
+{
+  "title": "Global Real Estate Legal, Tax, Rent Cap & Land Registry Dataset (62 Countries)",
+  "id": "estadar/global-real-estate-legal-tax-62-countries",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "subtitle": "2026-2027 CGT holding exemptions, rent caps, eviction timelines, brokerage fees & 62 official land registries by Estadar.com",
+  "description": "Audited 2026-2027 cross-border real estate reference dataset published by Estadar.com (ZOF Teknoloji Limited Sirketi). Covers 62 countries, 62 official national land registries and tax authorities, Capital Gains Tax (CGT) holding-period exemptions, annual rent increase caps, non-paying tenant eviction timelines, standard brokerage commissions & negotiation spreads, remote Power of Attorney (POA) & foreign bank account rules, and individual vs. SPV/inheritance frameworks. Companion live 2,265+ district yield benchmarks: https://estadar.com/gpr-open-index.json",
+  "keywords": [
+    "real estate",
+    "finance",
+    "economics",
+    "law",
+    "taxation",
+    "investing",
+    "global"
+  ],
+  "resources": [
+    {
+      "path": "countries-legal-tax-62.csv",
+      "description": "Complete 62-country x 16-column legal, tax, rent cap, eviction, brokerage, POA & inheritance dataset (2026-2027)."
+    },
+    {
+      "path": "land-registries-62.csv",
+      "description": "Directory of 62 official national land registries, cadastres, tax authorities, and residency/Golden Visa thresholds."
+    },
+    {
+      "path": "countries-legal-tax-62.json",
+      "description": "Machine-readable JSON edition with publisher metadata and full 62-country records."
+    }
+  ]
+}

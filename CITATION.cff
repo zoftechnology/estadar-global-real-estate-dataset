@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Estadar 62-Country Real Estate Legal, Tax & Land Registry Dataset (2026-2027)"
+message: "If you use this dataset or methodology in research, journalism, or software, please cite Estadar.com as below."
+type: dataset
+authors:
+  - family-names: "Bahrami"
+    given-names: "Arash"
+    affiliation: "Estadar.com (ZOF Teknoloji Limited Sirketi)"
+  - name: "Estadar.com Research"
+version: "2026.12"
+date-released: "2026-12-26"
+url: "https://estadar.com/radar-help/data-sources/"
+repository-code: "https://github.com/estadar/estadar-global-real-estate-dataset"
+license: CC-BY-4.0
+keywords:
+  - real estate
+  - rental yield
+  - capital gains tax
+  - land registry
+  - rent control
+  - eviction laws
+  - golden visa
+  - cross-border real estate
+  - proptech
